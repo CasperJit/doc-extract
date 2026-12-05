@@ -1,0 +1,13 @@
+ACME PRINT & DESIGN
+hello@acmeprint.example
+
+Bill #  P-7781
+Issued: November 5, 2026
+Payment due: December 5, 2026
+
+500x business cards, matte          1     89.00       89.00
+1000x flyers, A5                    1    145.00      145.00
+
+Subtotal    234.00
+Tax    0.00
+Amount Due (USD)    234.00

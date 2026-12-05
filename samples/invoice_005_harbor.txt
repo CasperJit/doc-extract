@@ -1,0 +1,14 @@
+HARBOR FREIGHT PARTNERS
+88 Dockside Road, Rotterdam
+
+INVOICE
+Invoice No: HFP-2026-77
+Invoice Date: 2026-10-30
+
+Description                  Qty      Unit       Amount
+Container handling             3     450.00      1350.00
+Storage, 12 days               1     280.00       280.00
+
+Subtotal                                          1730.00
+VAT 21%                                            363.30
+Total Due (EUR)                                   2093.30

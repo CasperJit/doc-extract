@@ -1,0 +1,75 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 828 >>
+stream
+BT
+/F1 11 Tf
+15 TL
+50 800 Td
+(NORTHWIND SUPPLY CO.) Tj
+T*
+(1420 Commerce Way, Denver, CO 80216) Tj
+T*
+(sales@northwindsupply.example | +1 303 555 0142) Tj
+T*
+() Tj
+T*
+(INVOICE) Tj
+T*
+(Invoice No: INV-2026-0042) Tj
+T*
+(Invoice Date: 03 Dec 2026) Tj
+T*
+(Due Date: 02 Jan 2027) Tj
+T*
+() Tj
+T*
+(Description                       Qty     Unit      Amount) Tj
+T*
+(Steel shelving unit, 72in          12    145.00     1740.00) Tj
+T*
+(Pallet jack, 2.5 ton                2    389.50      779.00) Tj
+T*
+(Safety gloves, 12-pack             40      8.25      330.00) Tj
+T*
+() Tj
+T*
+(Subtotal                                               2849.00) Tj
+T*
+(Sales Tax \(8%\)                                          227.92) Tj
+T*
+(Total Due \(USD\)                                        3076.92) Tj
+T*
+() Tj
+T*
+(Payment terms: Net 30) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000344 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1223
+%%EOF
